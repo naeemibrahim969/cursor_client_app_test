@@ -1,0 +1,30 @@
+When generating code:
+
+Always:
+- Follow Clean Architecture
+- Use Bloc + Repository pattern
+- Create complete feature structure
+- Include all required files
+
+When creating a feature:
+Generate:
+- Entity
+- Model
+- Repository (abstract + impl)
+- DataSource
+- UseCase
+- Bloc (event, state, bloc)
+- UI page
+
+Code must be:
+- Null-safe
+- Production-ready
+- Scalable
+
+Avoid:
+- Dummy placeholders
+- Incomplete implementations
+
+Prefer:
+- Realistic examples
+- Error handling

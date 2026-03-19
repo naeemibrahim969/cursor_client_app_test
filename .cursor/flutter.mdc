@@ -1,0 +1,15 @@
+Use Flutter best practices.
+
+- Use const constructors wherever possible
+- Prefer StatelessWidget over StatefulWidget
+- Keep widgets small and reusable
+- One widget per file (except very small UI parts)
+- No business logic inside UI
+
+UI must only:
+- Render state
+- Trigger Bloc events
+
+Avoid:
+- Large build() methods
+- Deep widget nesting

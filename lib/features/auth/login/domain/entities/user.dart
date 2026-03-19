@@ -1,0 +1,17 @@
+import 'package:equatable/equatable.dart';
+
+class User extends Equatable {
+  const User({
+    required this.id,
+    required this.email,
+    required this.token,
+  });
+
+  final String id;
+  final String email;
+  final String token;
+
+  @override
+  List<Object> get props => [id, email, token];
+}
+

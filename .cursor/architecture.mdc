@@ -1,0 +1,23 @@
+Follow Clean Architecture strictly.
+
+Layers:
+1. Presentation (UI + Bloc)
+2. Domain (Entities + UseCases + Repository contracts)
+3. Data (Models + DataSources + Repository implementations)
+
+Dependencies:
+- Presentation → Domain
+- Data → Domain
+- Domain → NO dependencies
+
+Flow:
+UI → Bloc → UseCase → Repository → DataSource
+
+Rules:
+- No cross-layer violations
+- No direct API calls outside Data layer
+- Entities must be pure Dart (no Flutter)
+
+UseCases:
+- One class = one action
+- Must be callable (call() method)

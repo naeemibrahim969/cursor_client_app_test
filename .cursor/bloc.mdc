@@ -1,0 +1,29 @@
+Use flutter_bloc ONLY.
+
+Each feature must include:
+- feature_bloc.dart
+- feature_event.dart
+- feature_state.dart
+
+Rules:
+- Bloc handles business logic ONLY
+- Bloc must NOT call APIs directly
+- Bloc must ONLY call use cases
+
+Events:
+- Represent user actions
+
+States:
+- Must be immutable
+- Must use Equatable
+
+Always use copyWith()
+
+Naming:
+- LoginBloc
+- LoginEvent
+- LoginState
+
+Avoid:
+- Putting logic inside UI
+- Direct repository calls in UI

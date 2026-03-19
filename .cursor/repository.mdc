@@ -1,0 +1,21 @@
+Use Repository Pattern strictly.
+
+- Domain defines abstract repository
+- Data layer implements repository
+
+Repository responsibilities:
+- Data transformation
+- Source selection (API or cache)
+
+Rules:
+- No UI imports
+- No Flutter imports
+- No BuildContext usage
+
+Structure:
+- domain/repositories/
+- data/repositories/
+
+Naming:
+- AuthRepository (abstract)
+- AuthRepositoryImpl (implementation)

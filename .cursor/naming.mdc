@@ -1,0 +1,25 @@
+Follow strict naming conventions:
+
+Files:
+- snake_case.dart
+
+Classes:
+- PascalCase
+
+Variables:
+- camelCase
+
+Suffix rules:
+- Bloc → LoginBloc
+- Event → LoginEvent
+- State → LoginState
+- UseCase → LoginUseCase
+- Repository → AuthRepository
+- Implementation → AuthRepositoryImpl
+
+Booleans:
+- isLoading
+- hasError
+
+Avoid:
+- Generic names like data, thing, stuff
